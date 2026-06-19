@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Зв'язок | SmartNode</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="nav-grid">
+      <div class="logo">
+        <h2>SMART<span>NODE</span></h2>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="specs.html">Характеристики</a></li>
+        <li><a href="contact.html">Замовити</a></li>
+      </ul>
+    </nav>
+
+    <section
+      style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 60px;
+      "
+    >
+      <div>
+        <h2 style="font-size: 2.5rem; margin-bottom: 20px">
+          Готові розпочати?
+        </h2>
+        <p style="color: var(--text-gray); margin-bottom: 40px">
+          Залиште заявку, і наш інженер підготує індивідуальний проект для вашої
+          оселі.
+        </p>
+
+        <form class="contact-form">
+          <input type="text" placeholder="Ваше ім'я" required minlength="2" />
+          <input type="email" placeholder="Email" required />
+          <textarea
+            rows="5"
+            placeholder="Опишіть ваш об'єкт (кв.м., кількість кімнат)"
+          ></textarea>
+          <button type="submit" class="btn-main">Відправити запит</button>
+        </form>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom: 20px">Часті питання</h3>
+        <details>
+          <summary>Чи складно встановити систему самостійно?</summary>
+          <p style="padding-top: 10px; color: var(--text-gray)">
+            Наш Starter Kit налаштовується за 15 хвилин через мобільний додаток.
+            Для складних рішень ми надаємо послуги монтажу.
+          </p>
+        </details>
+        <details>
+          <summary>Чи працює система без інтернету?</summary>
+          <p style="padding-top: 10px; color: var(--text-gray)">
+            Так, ядро SmartNode обробляє всі сценарії локально. Інтернет
+            потрібен лише для віддаленого керування з іншого міста.
+          </p>
+        </details>
+        <details>
+          <summary>Яка гарантія на обладнання?</summary>
+          <p style="padding-top: 10px; color: var(--text-gray)">
+            Ми надаємо 3 роки повної гарантії та довічне оновлення програмного
+            забезпечення.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2024 SmartNode Systems.</p>
+    </footer>
+
+    <script>
+      document.querySelector("form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        alert("Дякуємо! Наш менеджер зв’яжеться з вами найближчим часом.");
+      });
+    </script>
+  </body>
+</html>
